@@ -10,7 +10,7 @@ The analysis covers retention analysis, A/B testing, funnel analysis, and churn 
 ## Tools & Technologies
 - **Python** — Pandas, Matplotlib, Seaborn, Scikit-learn
 - **SQL** — Snowflake
-- **Visualization** — Tableau (dashboard link below)
+- - **Visualization** — Tableau ([Dashboard Link](https://public.tableau.com/app/profile/shuyu.wang8034/viz/GameUserBehaviorAnalysis/1?publish=yes))
 
 ## Project Structure
 game_user_behavior_analysis/
